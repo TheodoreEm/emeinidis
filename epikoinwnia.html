@@ -50,7 +50,7 @@
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css?v=black9">
   <link rel="stylesheet" href="responsive.css?v=black10">
-  <link rel="stylesheet" href="pages.css?v=black118">
+  <link rel="stylesheet" href="pages.css?v=black122">
   <script defer src="script.js?v=language59"></script>
 </head>
 <body data-page="contact">
@@ -89,7 +89,10 @@
             </div>
             <div class="field">
               <label for="email" data-i18n="contactFormEmailLabel">Email *</label>
-              <input id="email" name="email" type="email" autocomplete="email" required>
+              <div class="email-input-wrap">
+                <input id="email" name="email" type="email" autocomplete="email" required>
+                <span class="email-valid-indicator" aria-hidden="true">✓</span>
+              </div>
             </div>
             <div class="field">
               <label for="phone" data-i18n="contactFormPhoneLabel">Τηλέφωνο</label>
